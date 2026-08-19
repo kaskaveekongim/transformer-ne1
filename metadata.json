@@ -1,0 +1,7 @@
+{
+  "name": "ระบบรายงานผลการตรวจสอบหม้อแปลงไฟฟ้า",
+  "description": "ระบบบันทึกและรายงานผลการตรวจสอบหม้อแปลงไฟฟ้า พร้อมระบุพิกัด GPS แนบภาพถ่ายหน้างาน และบันทึกข้อมูลลง Google Sheets และ Google Drive",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
